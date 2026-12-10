@@ -1,0 +1,123 @@
+=====================================================================
+EXERCISE 01: THE FRIDGE - menus.txt
+=====================================================================
+
+HOUSEHOLD / ASSUMPTIONS (made up)
+---------------------------------------------------------------------
+- Household: Alex (parent, loves quick Mediterranean/French home
+  cooking, mostly vegetables, little red meat), partner, and 2 kids
+  (picky about spicy food, love pasta, eggs, cheese and fruit).
+- Habits: weeknight cooking, 30 minutes max, one pan/pot when possible.
+- Day 3: Sam joins (5 people total). Sam is allergic to NUTS.
+- Currency: euros (EUR). Budget cap for extra shopping: 60 EUR.
+- Pantry basics assumed available: olive oil, salt, pepper, dried herbs.
+
+
+1. FOOD SPOTTED IN THE FRIDGE
+---------------------------------------------------------------------
+(extracted from the photo by the AI; "?" = not 100% sure)
+
+Dairy / eggs
+  - Skyr (large tub)
+  - Cream cheese (St Moret) and a small tub of fresh cheese (?)
+  - Sliced cheese (2 packs)
+  - Yogurts (Activia) and small dessert cups
+  - Eggs (about 5-6 on the door shelf)
+  - Fresh milk (Lactel) and a bottle of fresh milk
+  - Almond milk (Alpro Amande)  <-- CONTAINS NUTS
+
+Deli / prepared food
+  - Sliced ham / charcuterie packs
+  - A wrapped sausage or deli meat in the bottom drawer (?)
+  - Pasta salad bowl
+  - Small tubs of prepared salads/dips (red tomato-based one, hummus-
+    like one) (?)
+  - Olives / mixed antipasti container (?)
+
+Vegetables
+  - Carrots (whole, in drawer) and grated carrots (container)
+  - Red bell pepper and green bell pepper
+  - Lettuce / green salad (2 containers)
+  - Cherry tomatoes (2 containers)
+
+Fruit
+  - Strawberries
+  - Diced pineapple/mango-type fruit (container)
+  - Oranges, lemons, apples/pears (fruit drawer)
+
+Condiments / sauces
+  - Ketchup (Heinz), mayonnaise, yellow mustard, Dijon-type mustard
+  - Vinaigrette / dressing bottle
+  - Soy sauce / dark sauce (?)
+  - Jams, jar of olives/tapenade (?), pesto-like jar (?), beige
+    spread jar (?)  <-- check labels: possible nut content
+
+Drinks
+  - Orange juice (Pressade + a bottle), Coca-Cola
+  - Evian water, San Pellegrino
+  - 4 bottles of wine
+
+
+2. DINNERS FOR 5 DAYS
+---------------------------------------------------------------------
++-----+-------------------------+--------+---------------------------------------------+------+
+| Day | Dish                    | People | Fridge items used                           | Prep |
++-----+-------------------------+--------+---------------------------------------------+------+
+| 1   | Veggie & ham omelette   | 4      | eggs, ham, sliced cheese, bell peppers,     | 20   |
+|     | with green salad        |        | cherry tomatoes, lettuce, vinaigrette       | min  |
++-----+-------------------------+--------+---------------------------------------------+------+
+| 2   | Creamy veggie pasta     | 4      | cream cheese, bell peppers, carrots, ham,   | 25   |
+|     | with ham                |        | cherry tomatoes, strawberries (dessert),    | min  |
+|     |                         |        | Skyr                                        |      |
++-----+-------------------------+--------+---------------------------------------------+------+
+| 3   | NUT-FREE chicken &      | 5      | carrots, bell peppers, soy sauce (check     | 30   |
+|     | veggie stir-fry with    | (Sam)  | label), fruit salad with pineapple/mango,   | min  |
+|     | rice + fruit salad      |        | oranges, apples, Skyr                       |      |
++-----+-------------------------+--------+---------------------------------------------+------+
+| 4   | Croque-monsieur with    | 4      | ham, sliced cheese, cherry tomatoes,        | 20   |
+|     | tomato-lettuce salad    |        | lettuce, mustard, vinaigrette               | min  |
++-----+-------------------------+--------+---------------------------------------------+------+
+| 5   | Lemon salmon with       | 4      | lemons, carrots, grated carrots, bell       | 25   |
+|     | couscous and veggies    |        | pepper, yogurts (dessert)                   | min  |
++-----+-------------------------+--------+---------------------------------------------+------+
+
+Notes
+  - Day 3 (nut allergy): do NOT use the Alpro almond milk, the pesto-
+    like jar, the beige spread jar or any sauce whose label mentions
+    nuts or "may contain traces". Use a clean pan and utensils.
+  - Day 1-2 use the produce that will spoil first (peppers, tomatoes,
+    lettuce, strawberries). Day 5 salmon is cooked last, bought fresh.
+  - Leftover pasta salad and prepared salads in the fridge can be
+    served as sides on any day.
+
+
+3. EXTRA SHOPPING LIST (sorted by aisle)
+---------------------------------------------------------------------
+Fruit & vegetables
+  - Onions, 1 kg ................................... 1.50 EUR
+  - Garlic, 1 head ................................. 0.80 EUR
+  - Broccoli, 1 large .............................. 1.80 EUR
+
+Meat & fish
+  - Chicken breast, 800 g .......................... 8.50 EUR
+  - Salmon fillets, 4 pieces ....................... 9.50 EUR
+
+Dairy & eggs
+  - Eggs, box of 12 ................................ 3.20 EUR
+  - Grated emmental, 200 g ......................... 2.20 EUR
+
+Bakery
+  - Sandwich bread (pain de mie) ................... 1.90 EUR
+
+Dry goods (pasta, rice, canned)
+  - Pasta, 500 g ................................... 1.20 EUR
+  - Rice, 1 kg ..................................... 2.50 EUR
+  - Couscous, 500 g ................................ 1.80 EUR
+  - Tomato passata, 1 carton ....................... 1.30 EUR
+
+Frozen
+  - Green peas, 450 g .............................. 1.80 EUR
+
+---------------------------------------------------------------------
+TOTAL ............................................ 38.00 EUR
+(Budget: 60 EUR -> 22.00 EUR margin)

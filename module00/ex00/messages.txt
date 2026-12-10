@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: Claude (claude.ai)
+- Original prompt: write me an email for my boss
+- Result: Claude returned a generic email template full of placeholders ([Boss's name], [reason]) and asked what the email was about; nothing I could send as it was.
+- Improved prompt: I work at Lumio, which is moving to Magrathea, and my manager is Marek. Write a polite, professional email to Marek asking how the move will work: the exact date and time, what each employee has to prepare, and what is covered by the company (transport, packing, costs). Keep it under 150 words and include a clear subject line.
+- Result: Claude wrote a short, ready-to-send email addressed to Marek, with a subject line and three precise questions (date and time, preparation, what is covered), in a professional tone and under 150 words.
+- What made the difference: Naming the recipient, the situation and the exact questions to ask, plus the tone and length, let the AI write a real email instead of a blank template.
+
+MESSAGE 2
+- Tool used: Claude (claude.ai)
+- Original prompt: dinner idea
+- Result: Claude gave a few random, unrelated dinner suggestions (pasta, stir-fry, salmon) with no regard to who was eating, how much time I had or what equipment was available, and asked me for more details.
+- Improved prompt: I'm cooking dinner for a household of 4, including 2 children, in the middle of moving: most of the kitchen is packed in boxes. Suggest 3 dinner ideas that take under 20 minutes, need only one pan or pot, and are kid-friendly. Format: a short list with the main ingredients for each idea.
+- Result: Claude proposed 3 quick one-pan meals (for example a cheesy pasta skillet and egg fried rice) with short ingredient lists, all realistic for a half-packed kitchen and acceptable to children.
+- What made the difference: Giving the household size, the time limit and the packed-kitchen constraint turned generic ideas into meals I could actually cook tonight.
+
+MESSAGE 3
+- Tool used: Claude (claude.ai)
+- Original prompt: explain pensions
+- Result: Claude gave a long, textbook-style explanation (public vs private schemes, contributions, retirement age) that was far too technical and detailed for a child.
+- Improved prompt: My 9-year-old is asking me why their grandmother doesn't work anymore. Explain pensions in simple words a 9-year-old can understand, in a warm tone, using an everyday analogy. Maximum 5 sentences.
+- Result: Claude gave a 4-sentence, friendly explanation using a piggy-bank analogy: grandma saved and paid in during her working life, and now she gets that money back every month so she can rest.
+- What made the difference: Specifying the audience (a 9-year-old), the tone, the analogy and the length limit changed both the vocabulary and the size of the answer.
